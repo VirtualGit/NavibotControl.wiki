@@ -1,9 +1,10 @@
-# Welcome to the NavibotArduino wiki
+# Welcome to the NavibotArduino project
 
+## Project aim
 This aim of this project is to provide an automated way to make your Samsun Navibot vacuum cleaner start automatically, using a specific cleaning mode.
 
 When you schedule a clean with the embedded program, the Navibot will clean in the normal mode. This project allows you to schedule a maximum cleaning or edge cleaning startup, both of them multiple times per day, during specific weekdays.
 
-How does it work ?
+## How does it work ?
 You will have to build a small and very easy to-do electornic circuit to send IR commands (like the remote control do)
 The different steps will be explained in details soon.
