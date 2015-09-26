@@ -3,7 +3,7 @@
 ## Project aim
 This aim of this project is to provide an automated way to make your Samsung Navibot vacuum cleaner start automatically, using a specific cleaning mode.
 
-When you schedule a clean with the embedded program, the Navibot will clean in the normal mode, once a day. This project allows you to schedule a maximum-cleaning or edge-cleaning startup, both of them multiple times per day, during specific weekdays.
+When you schedule a clean with the embedded program, the Navibot will clean in the normal mode, once a day. This project allows you to schedule a maximum-cleaning or edge-cleaning startup, both of them multiple times a day, during specific weekdays.
 
 ## How does it work ?
 You will have to build a small and very easy to-do electronic circuit to send IR commands (like the remote control do)
