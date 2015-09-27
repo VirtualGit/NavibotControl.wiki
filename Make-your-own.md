@@ -11,6 +11,10 @@ Board      |Clock SDA pin|Clock SCL pin|IR LED pin
 -----------|-------------|-------------|-----------
 Teensy 2.0 | D0 (5)      | D1 (6)      | C7 (10)
 
+The resistor is a standard 1/4 Watt. You may compute its value according to the IR LED you plan to use. You can use this formula : **R = (5 - U) / I**
+
+Where R is the wanted resistor value ih Ohm, U is the LED nominal tension in Volts and I the nominal current in A.
+
 Here is a breadboard view :
 <p align="center">
 <a href="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/navibot-arduino-fritzing_bb.png" target="_blank"><img style="float: right;" src="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/navibot-arduino-fritzing_bb.png" width="250"></a></p>
