@@ -3,9 +3,10 @@ This project will give your Samsung Navibot vacuum cleaner a second life. You sh
 In view of the above, I decided to make a little electronic circuit to make advanced scheduling, using a simple IR Led to control the robot, like the remote control does. 
 
 Let's see what this circuit looks like :
-![Cirtuit, component face](https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/circuit-top.jpg)
-
-![Cirtuit, bottom face](https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/circuit-bottom.jpg)
+<p align="center">
+<a href="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/circuit-top.jpg" target="_blank"><img style="float: right;" src="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/circuit-top.jpg" width="250"></a>
+<a href="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/circuit-bottom.jpg" target="_blank"><img style="float: right;" src="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/circuit-bottom.jpg" width="250"></a>
+</p>
 
 You could see that there's not so many components, moreover, all of them are not very expensive.
 The biggest board on the photos is simply a prototyping board. I didn't take the time to make a real electronic circuit.
