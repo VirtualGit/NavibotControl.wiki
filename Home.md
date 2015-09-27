@@ -6,6 +6,9 @@ This aim of this project is to provide an automated way to make your Samsung Nav
 When you schedule a clean with the embedded program, the Navibot will clean in the normal mode, once a day. This project allows you to schedule a maximum-cleaning or edge-cleaning startup, both of them multiple times a day, during specific weekdays.
 
 ## How does it work ?
-You will have to build a small and very easy to-do electronic circuit to send IR commands (like the remote control do)
+You will have to build a small and very easy to-do electronic circuit to send IR commands (like the remote control do). See detailed sections below to get all needed informations
 
-**The different steps will be explained in details soon.**
+* [[Overview & features|Overview]]
+* [[Approved boards|Approved-boards]]
+* [[Make your own|Make-your-own]]
+* [[Compile the software|Compile-the-software]]
