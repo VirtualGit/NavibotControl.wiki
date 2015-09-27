@@ -17,4 +17,4 @@ The board on the right is a real-time clock, so the main board can be aware of t
 
 Below the components, just a few welds.
 
-Now, you can check which [[main boards the provided software is compliant with|Approved-boards]], or if you want, you can [[learn more about the electronic circuit|Make-your-own]].
+Now, you can check which [[main boards the provided software is compliant with|Supported-boards]], or if you want, you can [[learn more about the electronic circuit|Make-your-own]].
