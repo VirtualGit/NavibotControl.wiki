@@ -9,6 +9,6 @@ When you schedule a clean with the embedded program, the Navibot will clean in t
 You will have to build a small and very easy to-do electronic circuit to send IR commands (like the remote control do). See detailed sections below to get all needed informations
 
 * [[Overview & features|Overview]]
-* [[Approved boards & features|Approved-boards]]
+* [[Approved boards|Approved-boards]]
 * [[Make your own|Make-your-own]]
 * [[Compile the software|Compile-the-software]]
