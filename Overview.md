@@ -17,7 +17,7 @@ The board on the right is a real-time clock, so the main board can be aware of t
 
 Below the components, just a few welds.
 
-And this is how the software let you schedule clean startup :
+And this is how the software let you schedule clean startup. You can choose which sort of cleaning to start for every day of week and every hour from 0am to 12pm :
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/scheduling.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/scheduling.png"></a>
