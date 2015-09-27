@@ -17,4 +17,10 @@ The board on the right is a real-time clock, so the main board can be aware of t
 
 Below the components, just a few welds.
 
+And this is how the software let you schedule clean startup :
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/scheduling.png" target="_blank"><img src="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/scheduling.png"></a>
+</p>
+
 Now, you can check which [[main boards the provided software is compliant with|Supported-boards]], or if you want, you can [[learn more about the electronic circuit|Make-your-own]].
