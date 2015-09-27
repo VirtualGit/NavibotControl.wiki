@@ -15,6 +15,8 @@ The resistor is a standard 1/4 Watt. You may compute its value according to the 
 
 Where R is the wanted resistor value ih Ohm, U is the LED nominal tension in Volts and I the nominal current in A.
 
+Note that if the board you have choosen is a 3.3V Vcc based, you must replace the value 5 by 3.3 in the formula.
+
 Here is a breadboard view :
 <p align="center">
 <a href="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/navibot-arduino-fritzing_bb.png" target="_blank"><img style="float: right;" src="https://raw.githubusercontent.com/wiki/VirtualGit/NavibotArduino/images/navibot-arduino-fritzing_bb.png" width="250"></a></p>
