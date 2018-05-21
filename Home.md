@@ -1,7 +1,7 @@
 # Welcome to the NavibotArduino
 
 ## Project aim
-<img align="right" src="http://www.lastshopping.it/blog/wp-content/thumbnails/4901.jpg" width="198">
+<img align="right" src="http://www.meilleuraspirateur.fr/wp-content/uploads/2011/04/Aspirateur-robot-Samsung-Navibot-SR8855-300x282.jpg" width="198">
 This aim of this project is to provide an automated way to make your Samsung Navibot vacuum cleaner starts automatically, using a specific cleaning mode.
 
 When you schedule a clean with the embedded program, the Navibot will clean in the normal mode, once a day. This project allows you to schedule a maximum-cleaning or edge-cleaning startup, both of them multiple times a day, during specific weekdays.
