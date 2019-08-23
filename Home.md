@@ -1,4 +1,10 @@
-# Welcome to the NavibotArduino
+# Welcome to the NavibotArduino - [DISCONTINUED]
+
+***
+
+<u>**UNFORTUNATELY, THIS PROJECT IS DISCONTINUED !**</u>
+
+***
 
 ## Project aim
 <img align="right" src="http://www.meilleuraspirateur.fr/wp-content/uploads/2011/04/Aspirateur-robot-Samsung-Navibot-SR8855-300x282.jpg" width="198">
